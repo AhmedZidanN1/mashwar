@@ -182,3 +182,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .hdr .wa{display:inline-flex;align-items:center;padding:7px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);color:var(--accent);font-weight:700;font-size:13px;line-height:1;white-space:nowrap}
 .hdr .wa:hover{background:color-mix(in srgb,var(--accent) 12%,transparent)}
 @media(max-width:520px){.hdr .wa{padding:6px 10px;font-size:12px}}
+
+/* the storefront hides its nav links on phones; the WhatsApp chip must stay */
+@media(max-width:720px){.hdr .nav a.wa{display:inline-flex}}
