@@ -1,1 +1,5 @@
-:root{--bg:#0b0e12;--fg:#eef1f5;--card:#14181e;--line:rgba(255,255,255,.12);--muted:#b3bcc5;--accent:#ef4444;--glow:rgba(239,68,68,.14);--glow2:rgba(239,68,68,.22);}
+:root{
+  --bg:#08090c; --bg2:#0f1116; --fg:#f2f4f7; --card:#13161d; --line:rgba(255,255,255,.10);
+  --muted:#9aa4b2; --accent:#ff8a1f; --accent2:#ffb25e; --glow:rgba(255,138,31,.16); --glow2:rgba(255,138,31,.26);
+  --radius:20px;
+}
