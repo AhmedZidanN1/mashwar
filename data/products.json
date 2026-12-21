@@ -782,7 +782,7 @@
    "name": "حامل موبايل شفط على التابلوه",
    "cat": "car",
    "sub": "حاجات عربيتك اليومية",
-   "price_egp": 1422,
+   "price_egp": 530,
    "price_usd": 26.21,
    "was_egp": 0,
    "discount": 0,
@@ -795,16 +795,12 @@
    "desc": "حامل موبايل شفط على التابلوه — بنعرضها بصور من المنتج نفسه، وبنسألك على المقاس أو اللون اللي تحتاجه قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "suction-cup-dashboard-phone-mount",
-   "alt": "حامل موبايل شفط على التابلوه — حاجات عربيتك اليومية من متجر mashwar"
+   "alt": "حامل موبايل شفط على التابلوه — حاجات عربيتك اليومية من متجر mashwar",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813043950422",
+   "supplier_cost_egp": 355,
+   "supplier_price_usd": 6.55
   }
- ],
- "hero": [
-  "magnetic-car-phone-holder-360",
-  "wireless-car-charger-15w-magnetic",
-  "air-vent-phone-holder"
- ],
- "meta": {
-  "usd_egp": 54.2565,
-  "generated": "2026-12-12"
- }
+ ]
 }
